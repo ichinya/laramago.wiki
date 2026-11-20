@@ -1,0 +1,3 @@
+# Laramago 0.1.7 benchmark evidence
+
+The manifest records the immutable source commit, byte size and SHA-256 of every report. Files under docs/benchmarks retain their relative layout. The six current study pairs and index come from the release commit; 68 older intermediate/rejected study files come from its published predecessor. All report bytes, failed-series records and capture-time status fields are preserved. Current study summaries and limitations are in docs/benchmarks/README.md and the release notes. Historical diagnostic counts and source snapshots differ; do not combine their measurements.

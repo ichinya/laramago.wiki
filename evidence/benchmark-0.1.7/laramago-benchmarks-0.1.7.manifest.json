@@ -1,0 +1,414 @@
+{
+  "format_version": 1,
+  "release": "0.1.7",
+  "current_report_commit": "36326ba6dbbcedf56466fb527299012d64acd224",
+  "historical_report_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+  "note": "Previously published report bytes are unchanged. Capture-time status and failed/rejected observations are retained. The current version takes precedence where both commits contain the same report path.",
+  "files": {
+    "docs/benchmarks/README.md": {
+      "source_commit": "36326ba6dbbcedf56466fb527299012d64acd224",
+      "bytes": 13462,
+      "sha256": "d1fa96a5aa9fe4d64543dba1ab477fee55f0db723a15787a97df74261ecf19de"
+    },
+    "docs/benchmarks/analyzer-depth-and-timing-2026-10-16.json": {
+      "source_commit": "36326ba6dbbcedf56466fb527299012d64acd224",
+      "bytes": 146154,
+      "sha256": "e1fc4a80588a4e706be1a066a82b50c3c1a082b48a8c2bbf4e8b3fa3176c5815"
+    },
+    "docs/benchmarks/analyzer-depth-and-timing-2026-10-16.md": {
+      "source_commit": "36326ba6dbbcedf56466fb527299012d64acd224",
+      "bytes": 14012,
+      "sha256": "2f58d01043d0356539f721ff502c3bb3546c85229ecf33117cb5c7e2dc377e9d"
+    },
+    "docs/benchmarks/analyzer-depth-memory-runtime-2026-10-20.json": {
+      "source_commit": "36326ba6dbbcedf56466fb527299012d64acd224",
+      "bytes": 157875,
+      "sha256": "581094977ee60fa1c79cfa8ed2cd4e9db8601b806df2e78cee87405fa2e36665"
+    },
+    "docs/benchmarks/analyzer-depth-memory-runtime-2026-10-20.md": {
+      "source_commit": "36326ba6dbbcedf56466fb527299012d64acd224",
+      "bytes": 3862,
+      "sha256": "a681b45d411c9c0d315187705a85c48f3aec8b470ab2babd18e2f83c8fad1197"
+    },
+    "docs/benchmarks/analyzer-depth-optimized-2026-10-20.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 157556,
+      "sha256": "6f95643e9c26cb9cf19b7b209e07fffe1ed325b30c82fa490ce464108e24bc90"
+    },
+    "docs/benchmarks/analyzer-depth-optimized-2026-10-20.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 3900,
+      "sha256": "e3f0c3f443ca736a74e6606bcce24117c4b3777c9fd0dea7322208156185167a"
+    },
+    "docs/benchmarks/analyzer-depth-refresh-2026-10-20.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 153976,
+      "sha256": "4c054bb27c9631af314166e5e2a030bdfa31489c78602ad02f78cfdd6abec8a7"
+    },
+    "docs/benchmarks/analyzer-depth-refresh-2026-10-20.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 4051,
+      "sha256": "127b3589a2f723494d7b148930223eddc35af48391b613db39d25726ce90163e"
+    },
+    "docs/benchmarks/anonymous-laravel-case-01-2026-10-15.json": {
+      "source_commit": "36326ba6dbbcedf56466fb527299012d64acd224",
+      "bytes": 40147,
+      "sha256": "05d4a4c9dffb810ca990f64ce96f03b3cbcde10c6810eb1d40714a6b50591f1f"
+    },
+    "docs/benchmarks/anonymous-laravel-case-01-2026-10-15.md": {
+      "source_commit": "36326ba6dbbcedf56466fb527299012d64acd224",
+      "bytes": 16147,
+      "sha256": "c8aaa4027a2f15044a05a71254ea7c5be6057a96ea0301df44eb3168f2659130"
+    },
+    "docs/benchmarks/cpu-coalesce-facts-and-larastan-2026-10-20.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 345269,
+      "sha256": "e29af1be578a98cdaf72b5bf669727f5a419f5cf12b552188c726ba1e69cd1fb"
+    },
+    "docs/benchmarks/cpu-coalesce-facts-and-larastan-2026-10-20.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 3875,
+      "sha256": "ab405ffc2a6a57232a114c46738359b5c9befcb7ab3f813cdccc9116d2475494"
+    },
+    "docs/benchmarks/cpu-compact-issue-facts-and-larastan-2026-10-20.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 343246,
+      "sha256": "a956a87f462f0787780840c18c77054448ea675021f8b44882f0f2e9b2212bdf"
+    },
+    "docs/benchmarks/cpu-compact-issue-facts-and-larastan-2026-10-20.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 4389,
+      "sha256": "1c3011d52d8684daaee058b0b83d5c7db0db1a818ec8ed9eeecccc6bc92a41b7"
+    },
+    "docs/benchmarks/cpu-compressed-syntax-and-larastan-2026-10-19.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 1220932,
+      "sha256": "ba0933ee96df57e89926e82d54cf57a21f5b777beaab82b50d18a8ef6185c37f"
+    },
+    "docs/benchmarks/cpu-compressed-syntax-and-larastan-2026-10-19.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 5244,
+      "sha256": "5911e52fe8d590a6f5948d92fb3af347315b640aed2042bea21ea4b56fb2f5c3"
+    },
+    "docs/benchmarks/cpu-extra-scan-facts-and-larastan-2026-10-20.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 350203,
+      "sha256": "1fb45fbfc1e863c9f6d884cd2d3d405faf2cff51fc846557fc2c6ec60327b5a0"
+    },
+    "docs/benchmarks/cpu-extra-scan-facts-and-larastan-2026-10-20.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 4178,
+      "sha256": "5019fb1046c5e25505c4202cdd4765d3754ca2f8e4b10b0bcbf054ae8026f8a2"
+    },
+    "docs/benchmarks/cpu-inertia-eligibility-and-larastan-2026-10-19.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 1212734,
+      "sha256": "d42e1d2a0447623db4ab750b157ae2cc8f010dce722ec6c48384988997dc384b"
+    },
+    "docs/benchmarks/cpu-inertia-eligibility-and-larastan-2026-10-19.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 4155,
+      "sha256": "7d2c389a34fc77b5bea1352be71ee3e1c129bb5c0ae0fede8abe2be430964e4a"
+    },
+    "docs/benchmarks/cpu-issue-source-and-larastan-2026-10-19.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 265194,
+      "sha256": "22c2214d43f65bc5bcf1fd7c35379807ff6e5d3ea4bb1332d69e3c9d8ec9d253"
+    },
+    "docs/benchmarks/cpu-issue-source-and-larastan-2026-10-19.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 4883,
+      "sha256": "05216040cf34f83610add01602d4aca7a9629e04c2b88bc3b083fb3ec20cc094"
+    },
+    "docs/benchmarks/cpu-memory-and-wsl-2026-10-19.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 366154,
+      "sha256": "722aed37b65e6ee83b8ee0a12b91c65563cef80dada7dba4e101c5f49ec899ca"
+    },
+    "docs/benchmarks/cpu-memory-and-wsl-2026-10-19.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 6171,
+      "sha256": "07c5fa0e93669006d6700b5cfee6e2181854654aaefc88cfe0ec45a87fd0e2c2"
+    },
+    "docs/benchmarks/cpu-memory-runtime-combination-and-larastan-2026-10-20.json": {
+      "source_commit": "36326ba6dbbcedf56466fb527299012d64acd224",
+      "bytes": 354277,
+      "sha256": "1e0ab875902ebdb9f3ee4c602e572765fe78f48bd462a1662954de4a54581430"
+    },
+    "docs/benchmarks/cpu-memory-runtime-combination-and-larastan-2026-10-20.md": {
+      "source_commit": "36326ba6dbbcedf56466fb527299012d64acd224",
+      "bytes": 5770,
+      "sha256": "52c0b8c8c026aa9dbc82d0fcabffaa33fbec284d74a0399cef4d111b678d1525"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-16.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 520403,
+      "sha256": "22d48eb51780114088ee4983e02f774c5bc333f0d8f1ffedd74e8406cde2a48f"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-16.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 13280,
+      "sha256": "d4fcd8fbec4b9959e8eec75b7c60ecfb6024ecf9f192321b2164455fe429124b"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-17-pass-2.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 887796,
+      "sha256": "951548cbc2cc7eae527fc1969a5e78aef77ff7937a2e099b818ef909df0224cc"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-17-pass-2.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 8220,
+      "sha256": "57de91ae3e6ad93de9ae58730b7b621b9cffa4d617591e3f3b84f9faec016b86"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-17.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 962107,
+      "sha256": "e6b9226fac7a7fc9c717f042020e440a6e6d47035d1fbc4d1f2cc0a295563c3e"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-17.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 10967,
+      "sha256": "248f2e035ebee0a7330fb68972f5adfa1475914ad1ae96e8a4dc9d17145abc1c"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-10.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 1080994,
+      "sha256": "964d7d866b86367fe48f05b237eb37f32ef0be1ca18104ad038cc649a48c731a"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-10.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 9060,
+      "sha256": "4bd39fbda922e6783c901dcaa7fa5010f83ed7140e8ea14cb4ab06d3f1542ef0"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-11.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 1057902,
+      "sha256": "3c083ea4bed19ce5e6ca26a5f6a1326e3414073943e75c999a07d2197fbf4b2d"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-11.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 8974,
+      "sha256": "71c2130cf98aaac709e681e5942d746e8831b9edd369998a099d32a45f9876c4"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-12.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 1178080,
+      "sha256": "6dbbc4a070c20ec2eb1e05501db20c370ed6726321cd0b9d6ccce1bae7b0e5bf"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-12.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 11631,
+      "sha256": "5c9084239706fe443c212cb3d2a5f45b3cf0948e7442d1fbb87b451816f44fdf"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-13.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 1041453,
+      "sha256": "f5e88301dae805a34bb595f49b44aa95b408cd1e38e23155839c86a7690e1722"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-13.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 8953,
+      "sha256": "f62861d7f4c1b15f216bbd5d79ea86a48e1e3fdcbfd6aa9f7cb41eaa3a26e120"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-14.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 1077167,
+      "sha256": "c18ff951505eb27ba3a91d0774ab92b72faaa4592eaa3d93ca9517082b3c3533"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-14.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 8773,
+      "sha256": "b88a9c403418af3afd884c139084bad613fb0f3b4f19ebe8c15130b28b365e17"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-15.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 1079246,
+      "sha256": "f517aa7b863e6ee939ab52de28a47b2126ede54eb3b922c8793cbcb4241a9905"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-15.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 9061,
+      "sha256": "6e5f9ef66126ca4d163e5eb3250f5a95ca103f5636534d8fd297ef8b48ac3288"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-16.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 564483,
+      "sha256": "da014044d1668c455394625395b1584cee1bda953596a5e92b36bd9dd745f5b1"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-16.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 8219,
+      "sha256": "6e00a0235b9c3d15108f53cb54a055a104e546339cd31840382613b3dabe9094"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-2.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 963233,
+      "sha256": "0050b6c468fe70c4a4c124427e223c5fd34775c5bb57d94c71920fb0656213f5"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-2.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 8984,
+      "sha256": "b0971c5badb0a87f63d7510302fff6a72371c2e0c649120c4c28ec8ac4565174"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-3.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 910962,
+      "sha256": "587f2b1ae9c5ce718abf366c66e1fada2b89f4344772a46191eddc192407a0c0"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-3.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 7142,
+      "sha256": "0a4423012200ad34db53b24b44dd2d8e50a0f3f7467d2d7e1d1488dab262d7c2"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-4.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 888155,
+      "sha256": "28efb8105218c88e41adb1b6827dd9a434df055dd4d6fa36d6d03efbdb71818e"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-4.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 8146,
+      "sha256": "a4a127829fd5fa2783abdc259e5e5adc406d7deed84e785bd308e887a3eea16b"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-5.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 966903,
+      "sha256": "bd65e9aabd75c1e88aac5b51c7d5646fb3053e9ae4e23e3138a59f1eee1fae63"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-5.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 7774,
+      "sha256": "06f26291d20cd3a4f5d2ade6cea1deca930f870ed747fd7bcb75a334c25a1d4b"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-6.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 968146,
+      "sha256": "8f8d628fe163ece97a3e4a099cb5b162c55c4236c7b889832ae67aee51e71ec8"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-6.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 8599,
+      "sha256": "b63980b9ed1db05e264c25c7f8c09cc34e75b3ced4f7b7cf4b9856c5761af62e"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-7.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 976063,
+      "sha256": "4db85fcd4aee678741747d36bf1077e15f07df129a9b97809721d6abfa697e86"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-7.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 8355,
+      "sha256": "371c2167579a3e3b0117005e16c98b53f8855fb9d1fdca60dfd04e3b0757281b"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-8.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 1010337,
+      "sha256": "395bc3ada36665bb3c775cf2aa11c87fe4af1d1d165d76a32c95a9b17c25892b"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-8.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 8620,
+      "sha256": "5845bf2a8572b4d34d7350f08f646c1a19bf91ff1f99d785b3b61e8ecca51b7e"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-9.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 1052595,
+      "sha256": "111e5dda02e37e57acaa1911476c78b500ae88514c909c78e60fe4ae375fe139"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18-pass-9.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 8699,
+      "sha256": "9c2bd7e07e3db7372df8fc8d8168f4e8b3d6357603b66dea444b34d8e7b7a6a2"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 787298,
+      "sha256": "1c2747d66f90487c6338922a1abc5ed4e09800c1c2b434e677ceb40442dad9af"
+    },
+    "docs/benchmarks/cpu-profile-and-optimization-2026-10-18.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 4025,
+      "sha256": "4efad77858183bcc796ef4b1e8500316388c03b1f24f1f8c3e6f492e6663353a"
+    },
+    "docs/benchmarks/cpu-scan-facts-and-larastan-2026-10-20.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 1292435,
+      "sha256": "cfb1f25b51d0bba0215203815cc46da5642e27ee2180fee5a5f3aa7872742efb"
+    },
+    "docs/benchmarks/cpu-scan-facts-and-larastan-2026-10-20.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 5929,
+      "sha256": "46bee3c2bc58ac77ef4843c436301dd9e1584386fa20dcddd123232bc8239312"
+    },
+    "docs/benchmarks/cpu-shared-walk-and-larastan-2026-10-19.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 840213,
+      "sha256": "7258923b49e028a6281e1e609df32b4499f20182e2c808c75c641d43c59116fc"
+    },
+    "docs/benchmarks/cpu-shared-walk-and-larastan-2026-10-19.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 11276,
+      "sha256": "f6ee2abfb6adf6da5e1d380caf878724869766c2b53a0ec4f23f6edd6aee65f5"
+    },
+    "docs/benchmarks/cpu-string-helper-and-larastan-2026-10-19.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 1195584,
+      "sha256": "a0b92d9a2cd7ec1d1689f7c90682b4fcc09547bc4aaec5c1fcc984c5698a0a94"
+    },
+    "docs/benchmarks/cpu-string-helper-and-larastan-2026-10-19.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 4289,
+      "sha256": "78473735a1b04c1398931ccdb12ed637ca5ca0b6d09d7a1a67da9becce06fc57"
+    },
+    "docs/benchmarks/native-full-check-2026-10-20.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 2928,
+      "sha256": "cbf4115080a80608dc76500416342615eb15a3cb9b1ecfe9e0114ae119d23923"
+    },
+    "docs/benchmarks/native-full-check-2026-10-20.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 2239,
+      "sha256": "1425c30d6e9c3acf14d2b5dc1a0251d38118f870e239b3960abcdf0a24ac6d80"
+    },
+    "docs/benchmarks/native-full-check-final-2026-10-20.json": {
+      "source_commit": "36326ba6dbbcedf56466fb527299012d64acd224",
+      "bytes": 74013,
+      "sha256": "a6553d41ccb2a1584c6d337a33cbc29fee9e7badb4bd627d4b6c768d90cb318f"
+    },
+    "docs/benchmarks/native-full-check-final-2026-10-20.md": {
+      "source_commit": "36326ba6dbbcedf56466fb527299012d64acd224",
+      "bytes": 1751,
+      "sha256": "c2aacf8bca9a2c2e3e88de1a6ce805565e2ae06ed2dcf255aa5b72e6a3c51999"
+    },
+    "docs/benchmarks/native-windows-and-larastan-2026-10-20.json": {
+      "source_commit": "36326ba6dbbcedf56466fb527299012d64acd224",
+      "bytes": 170048,
+      "sha256": "1fc1d6e08bef318e509f52c3ee3b0d2c2c937856afc509c2752f20eba2656268"
+    },
+    "docs/benchmarks/native-windows-and-larastan-2026-10-20.md": {
+      "source_commit": "36326ba6dbbcedf56466fb527299012d64acd224",
+      "bytes": 4894,
+      "sha256": "39c2fb908a537758d3c037a07394c834d9b5ecf920a3c037fbf43de4f86e4700"
+    },
+    "docs/benchmarks/optimization-check-2026-10-16.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 19480,
+      "sha256": "5615bd79dd8fd5f4e31ebba9ff67494acf97df9d70c56f4fb9c2cd0df6bc5c2e"
+    },
+    "docs/benchmarks/optimization-check-2026-10-16.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 8530,
+      "sha256": "8e7eb16e2895cf1b73cfdf6bc527d365ada917b8a5addfcbe51802af8290af6b"
+    },
+    "docs/benchmarks/retained-roots-2026-10-20.json": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 79621,
+      "sha256": "6b08721d72a18b0729d151a329f8d8ff0fff02acc5aa0f0566881c9957c050d0"
+    },
+    "docs/benchmarks/retained-roots-2026-10-20.md": {
+      "source_commit": "3eb08dc8c930aa162ae0b63e88f9ce6b1cd59020",
+      "bytes": 3578,
+      "sha256": "36e58392443c8900bfbd562f45fe0650cd3a25bb5c86ae9d6caa2c677827424c"
+    }
+  }
+}
